@@ -1,0 +1,42 @@
+{
+  "heroTitle": "LEVIATHAN",
+  "heroText": "Создавай будущее вместе с нами.",
+  "aboutText": "Leviathan — фракция, созданная для тех, кто хочет быть частью чего-то большего. Мы развиваем поселения, добываем ресурсы, строим масштабные проекты и вместе создаём собственную историю.",
+  "roles": [
+    "Leviathan",
+    "Глас Leviathan",
+    "Мастер",
+    "Хранитель",
+    "Сердце"
+  ],
+  "roleDescriptions": {},
+  "departments": [
+    "Ресурсы",
+    "Механизмы и фермы",
+    "Строительство"
+  ],
+  "departmentDescriptions": {},
+  "history": [
+    {
+      "year": "2021",
+      "title": "Начало пути",
+      "description": "Добавьте сюда историю основания и первые события фракции."
+    },
+    {
+      "year": "2022",
+      "title": "Новая глава",
+      "description": "Опишите важные события, достижения и изменения."
+    },
+    {
+      "year": "2026",
+      "title": "Сегодня",
+      "description": "Продолжение истории Leviathan."
+    }
+  ],
+  "members": [],
+  "links": {
+    "discord": "https://discord.gg/AdRBckN2k",
+    "telegram": "https://t.me/leviathanfrr",
+    "youtube": "https://youtube.com/@leviathanfrac"
+  }
+}
